@@ -1,0 +1,15 @@
+id = "worldmap"
+name = "World Map"
+version = "0.3.0"
+description = "A self-writing full-screen world map: opens with M, pans by dragging, zooms through three detail levels (up to 4096 blocks), marks waypoints that persist per world and dimension and draws them as beams in the world, and has a cave mode. Drawn from the client's own chunks with vanilla's map colours and shading."
+authors = ["World Map for Horizon"]
+license = "MIT"
+credits = "Colour table and shading follow vanilla's MapItem.update."
+homepage = "https://github.com/TeamTwilight"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "b7029ff2991d3041c535a63bca4e888d057b6a489abe277c924fcc9a9806964e514918fd6a60c7f864295bf0a94e14e50dcdeb63c1381cdb045cb4e26bd26c50"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

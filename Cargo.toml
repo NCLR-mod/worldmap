@@ -1,0 +1,14 @@
+[package]
+name = "worldmap"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+horizon-mod-api = { path = "../horizon/crates/horizon-mod-api" }
+log = "0.4"
+
+[package.metadata.horizon]
+sdk = "2da1c007d805b4090fc10812762944a3d1a59667"
+
+[workspace]
